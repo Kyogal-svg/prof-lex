@@ -1,0 +1,1 @@
+{\n  "name": "prof-lex-backend",\n  "version": "1.0.0",\n  "description": "Backend para Professor Digital de Direito",\n  "main": "api/chat.js",\n  "scripts": {\n    "dev": "vercel dev",\n    "build": "echo 'Build complete'"\n  },\n  "dependencies": {\n    "@vercel/node": "^3.0.0"\n  },\n  "engines": {\n    "node": "18.x"\n  }\n}\n
